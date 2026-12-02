@@ -1,8 +1,10 @@
 {
 	"@metadata": {
 		"authors": [
-			"Nayvik"
+			"Nayvik",
+			"Srf123"
 		]
 	},
+	"bs-readers-header-ts": "ದಿನಾಂಕ",
 	"bs-readers-header-page": "ಪುಟ"
 }
