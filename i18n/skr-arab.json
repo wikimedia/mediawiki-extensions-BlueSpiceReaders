@@ -1,8 +1,39 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
-	"bs-readers-info-dialog-column-readers": "قارئین"
+	"bs-readers-desc": "اوہناں لوکاں دی لسٹ بݨیندی ہے جنہاں صفحہ پڑھیا",
+	"prefs-readers": "پڑھݨ آلے",
+	"bs-readers-title": "{{PLURAL:$1|{{GENDER:$2|پڑھݨ آلا}}|پڑھݨ آلا}}",
+	"readers-user": "$1 ولوں {{GENDER:$1|پڑھے ڳئے}} صفحے",
+	"readers": "\"$1\" دے پڑھݨ آلا",
+	"bs-readers-contentactions-label": "پڑھݨ آلا ݙیکھو",
+	"bs-readers-pagenotexists": "صفحہ موجود کائنی۔",
+	"bs-readers-pref-active": "پڑھݨ آلا چالو کرو",
+	"bs-readers-emptyinput": "کُئی صفحہ کائنی ݙتا ڳیا۔",
+	"bs-readers-header-username": "ورتن آلے دا ناں",
+	"bs-readers-header-readerspath": "پڑھݨ آلا",
+	"bs-readers-header-ts": "تاریخ",
+	"bs-readers-header-page": "صفحہ",
+	"apihelp-bs-readers-data-store-summary": "خاص صفحے دی پڑھݨ آلا معلومات گھنو۔",
+	"apihelp-bs-readers-users-store-summary": "خاص صفحے دی سارے پڑھݨ آلا معلومات گھنو۔",
+	"apihelp-bs-readers-page-readers-store-summary": "سارے صفحیاں دے سارے پڑھݨ آلا گھندی ہے",
+	"apihelp-bs-readers-revision-readers-store-summary": "صفحے دیاں ساریاں سودھاں دے سارے پڑھݨ آلا گھندی ہے",
+	"apihelp-bs-readers-tasks-summary": "Readers کیتے عام عمل ݙیندی ہے",
+	"action-viewreaders": "صفحیاں دے پڑھݨ آلا ݙیکھو",
+	"action-viewrevisionreaders": "صفحے دی اکیلی سودھ دے پڑھݨ آلا ݙیکھو",
+	"right-viewreaders": "کہیں صفحے دے پڑھݨ آلے ویکھو",
+	"right-viewrevisionreaders": "کہیں صفحے دے ہکے نسخے دے پڑھݨ آلے ویکھو",
+	"bs-readers-privacy-transparency-working-readers": "BlueSpiceReaders - {{GENDER:$3|تساں}} $2 تے صفحہ $1 پڑھیا",
+	"bs-readers-header-read-by": "پڑھیا ڳئے",
+	"bs-readers-header-revision-id": "سودھ ID",
+	"bs-readers-header-revision-date": "سودھ تاریخ",
+	"bs-readers-header-read-on": "پڑھیا ڳیا",
+	"revisionreaders": "\"$1\" دی سودھ نال پڑھݨ آلا",
+	"bs-readers-info-dialog": "ایں صفحے دے پڑھݨ آلا",
+	"bs-readers-info-dialog-column-readers": "قارئین",
+	"bs-readers-permission-error": "اجازت غلطی"
 }
